@@ -8,9 +8,9 @@ dependencies = [
 
 [dependency-groups]
 ingest = [
-    "google-auth>=2.63.1",
-    "google-auth-oauthlib>=1.5.0",
-    "google-cloud-bigquery>=3.47.0",
+    "google-auth>=2.63.7",
+    "google-auth-oauthlib>=1.6.0",
+    "google-cloud-bigquery>=3.47.2",
     "requests>=2.34.2",
     "pydantic>=2.14.4",
 ]
@@ -24,7 +24,7 @@ sqlmesh = [
     "psycopg2-binary",
 ]
 lineage = [
-    "openlineage-python>=1.55.0",
+    "openlineage-python>=1.56.0",
     # SQLMesh のモデル評価を OpenLineage で計装（Phase 2）。set_console() で
     # console を差し替え START/COMPLETE/FAIL + カラム lineage + 実行統計を emit。
     "sqlmesh-openlineage>=0.1.0",
